@@ -5,7 +5,7 @@
 
 Built to bypass standard WAF blocks (like Cloudflare TLS fingerprinting) and perform deep manual header analysis.
 
-## ⚡ Features
+##  Features
 - **C++ Native Engine:** Fast port connectivity check via JNI (Java Native Interface). No third-party libraries.
 - **Java HTTP Client:** Bypasses standard WAF blocks by mimicking browser User-Agents and TLS fingerprints.
 - **JSON Output:** Parses headers, status codes, and body snippets into valid JSON format for easy extraction.
@@ -13,7 +13,7 @@ Built to bypass standard WAF blocks (like Cloudflare TLS fingerprinting) and per
 
 ---
 
-## 🛠️ Complete Setup Tutorial (from Scratch)
+##  Complete Setup Tutorial (from Scratch)
 
 This tutorial is specifically written for **Windows 10/11** users using **WSL 2 (Ubuntu)**. 
 
@@ -90,6 +90,5 @@ Standard tools like `curl` or `nmap` often trigger Web Application Firewalls (WA
 ## 📜 License
 This project is open-source and available under the MIT License. Use it responsibly.
 ```
-
 
 
